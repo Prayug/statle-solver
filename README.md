@@ -1,0 +1,11 @@
+# statle-solver
+
+Side project for [statle.fun](https://statle.fun): six random Pokémon, pick each stat (HP / Atk / Def / SpA / SpD / Spe) at most once — goal is max sum.
+
+`data.py` pulls PokeAPI’s public CSVs into `pokemon_stats.json`. `solver.py` is a 6-bit mask DP for the optimal move when you can type the mon name in the terminal.
+
+```bash
+pip install -r requirements.txt
+python data.py   # refresh cache if you want
+python play.py
+```
