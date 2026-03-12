@@ -9,3 +9,7 @@ pip install -r requirements.txt
 python data.py   # refresh cache if you want
 python play.py
 ```
+
+## Interactive rounds
+
+`play.py` — type a species name or id each round; it prints the best stat and a per-option score table.
