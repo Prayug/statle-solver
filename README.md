@@ -13,3 +13,7 @@ python play.py
 ## Interactive rounds
 
 `play.py` — type a species name or id each round; it prints the best stat and a per-option score table.
+
+## simulate.py
+
+Monte Carlo: same random games under greedy / fixed order / optimal. Good sanity check that the DP beats baselines.
