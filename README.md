@@ -17,3 +17,7 @@ python play.py
 ## simulate.py
 
 Monte Carlo: same random games under greedy / fixed order / optimal. Good sanity check that the DP beats baselines.
+
+## Vision / sprites
+
+`sprites.py` downloads official art; `vision.py` crops screenshots and matches hashes. Messy but works when you refuse browser automation.
