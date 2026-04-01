@@ -21,3 +21,7 @@ Monte Carlo: same random games under greedy / fixed order / optimal. Good sanity
 ## Vision / sprites
 
 `sprites.py` downloads official art; `vision.py` crops screenshots and matches hashes. Messy but works when you refuse browser automation.
+
+## auto.py
+
+Clipboard flow: snip the mon, Enter, get pick — six rounds tracked in the terminal.
