@@ -25,3 +25,7 @@ Monte Carlo: same random games under greedy / fixed order / optimal. Good sanity
 ## auto.py
 
 Clipboard flow: snip the mon, Enter, get pick — six rounds tracked in the terminal.
+
+## live.py
+
+Tk floater: `--screen` + mss watches a region, or default **browser** mode with Playwright reading `/storage/pokemon/{id}/` from the DOM (much more reliable).
