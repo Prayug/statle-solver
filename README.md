@@ -29,3 +29,7 @@ Clipboard flow: snip the mon, Enter, get pick — six rounds tracked in the term
 ## live.py
 
 Tk floater: `--screen` + mss watches a region, or default **browser** mode with Playwright reading `/storage/pokemon/{id}/` from the DOM (much more reliable).
+
+## hunt_high_score.py
+
+Offline multiprocessing: keep rolling optimal-policy games until someone clears a score target (e.g. 800).
