@@ -33,3 +33,7 @@ Tk floater: `--screen` + mss watches a region, or default **browser** mode with 
 ## hunt_high_score.py
 
 Offline multiprocessing: keep rolling optimal-policy games until someone clears a score target (e.g. 800).
+
+## play_statle_live.py
+
+Experimental: several headed Chromes trying to click through the real statle UI (reroll toggles, optional prune). Fragile but fun.
