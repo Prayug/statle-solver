@@ -1,0 +1,20 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.DS_Store
+.idea/
+.vscode/
+
+# Local screen-capture setup (user-specific region)
+live_config.json
+
+# Vision assets (regenerate: python sprites.py or live flow)
+sprites_cache/
+sprite_hashes.json
+
+# Playwright browser binaries if ever installed in-project
+.playwright/
